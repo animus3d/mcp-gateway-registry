@@ -1,0 +1,14 @@
+{
+  "server_name": "Chain.Love MCP",
+  "description": "Discover blockchain networks and search the Chain.Love infrastructure registry.",
+  "path": "/chain-love",
+  "proxy_pass_url": "https://app.chain.love/mcp",
+  "supported_transports": ["streamable-http"],
+  "auth_scheme": "none",
+  "append_mcp_path": false,
+  "tags": ["blockchain", "infrastructure", "discovery"],
+  "status": "active",
+  "provider_organization": "Chain.Love",
+  "provider_url": "https://chain-love.gitbook.io/mcp-module",
+  "visibility": "public"
+}

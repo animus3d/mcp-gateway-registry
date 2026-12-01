@@ -97,6 +97,7 @@ See the [cli/examples/](../../cli/examples) directory for complete registration 
 **MCP Servers:**
 - `currenttime.json` -- minimal server example
 - `cloudflare-docs-server-config.json` -- server with full configuration
+- [`chain-love-server-config.json`](../../cli/examples/chain-love-server-config.json) -- hosted Streamable HTTP example with no upstream credentials and an explicit `/mcp` endpoint (`append_mcp_path: false`). After registering, call `discover_networks` to check that the server returns network keys. Registry authentication still applies.
 - `complete-server-example.json` -- all available fields documented
 
 **A2A Agents:**
